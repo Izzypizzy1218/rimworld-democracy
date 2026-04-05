@@ -342,7 +342,7 @@ namespace DemocracyMod
         }
 
         // ════════════════════════════════════════════════════════════════════════
-        // 정책 2: 미래 자원 담보 대출 (은 200개 드랍, 7일 후 300개 회수 or 습격)
+        // 정책 2: 미래 자원 담보 대출 (은 2000개 드랍, 15일 후 3000개 회수 or 습격)
         // ════════════════════════════════════════════════════════════════════════
         private void ApplyPolicy_Loan()
         {
@@ -388,7 +388,7 @@ namespace DemocracyMod
 
             if (remaining <= 0)
             {
-                Messages.Message("DemMod_LoanDue".Translate(debt.silverOwed), MessageTypeDefOf.NegativeEvent);
+                Messages.Message("DemMod_LoanDue".Translate(debt.silverOwed), MessageTypeDefOf.PositiveEvent);
             }
             else
             {

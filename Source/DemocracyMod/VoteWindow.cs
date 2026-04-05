@@ -167,7 +167,7 @@ namespace DemocracyMod
             GUI.color   = ColorFor;
             Text.Anchor = TextAnchor.MiddleLeft;
             Widgets.Label(new Rect(rect.x, rect.y, rect.width * 0.4f, rect.height),
-                "DemMod_For".Translate() + $": {_vote.VotesFor}명");
+                "DemMod_For".Translate() + $": {_vote.VotesFor}");
 
             // 투표자 수
             GUI.color   = Color.white;
@@ -179,7 +179,7 @@ namespace DemocracyMod
             GUI.color   = ColorAgainst;
             Text.Anchor = TextAnchor.MiddleRight;
             Widgets.Label(new Rect(rect.x + rect.width * 0.6f, rect.y, rect.width * 0.4f, rect.height),
-                "DemMod_Against".Translate() + $": {_vote.VotesAgainst}명");
+                "DemMod_Against".Translate() + $": {_vote.VotesAgainst}");
 
             GUI.color   = Color.white;
             Text.Anchor = TextAnchor.UpperLeft;
@@ -305,7 +305,8 @@ namespace DemocracyMod
             {
                 if (Widgets.ButtonText(new Rect(rect.x, rect.y + 8f, 150f, 32f), "[Dev] Force End"))
                 {
-                    VoteManager.GetFor(_vote.voteTable.Map).FinalizeVote(_vote);
+                    var mgr = _vote.voteTable != null ? VoteManager.GetFor(_vote.voteTable.Map) : null;
+                    mgr?.FinalizeVote(_vote);
                 }
             }
 

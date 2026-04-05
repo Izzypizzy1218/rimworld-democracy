@@ -19,11 +19,6 @@ namespace DemocracyMod
         public ActiveVote CurrentVote => VoteMgr?.GetActiveVoteForTable(this);
         public bool IsVoteInProgress => CurrentVote != null;
 
-        public override void SpawnSetup(Map map, bool respawningAfterLoad)
-        {
-            base.SpawnSetup(map, respawningAfterLoad);
-        }
-
         // ── 투표 시작 ─────────────────────────────────────────────────────────
         public bool TryStartVote(
             VoteTopicType topicType,
@@ -157,7 +152,7 @@ namespace DemocracyMod
             }
             else
             {
-                sb.Append("DemMod_InspectIdle".Translate(GetEligibleVoters().Count));
+                sb.Append("DemMod_InspectIdle".Translate(Map.mapPawns.FreeColonistsSpawnedCount));
             }
 
             return sb.ToString().TrimEnd();

@@ -104,8 +104,6 @@ namespace DemocracyMod
         PrisonerRelease,        // 죄수 석방
         PrisonerRecruitment,    // 죄수 영입
         ColonyPolicy,           // 식민지 정책
-        ResourceAllocation,     // 자원 배분
-        Custom                  // 커스텀 안건
     }
 
     /// <summary>

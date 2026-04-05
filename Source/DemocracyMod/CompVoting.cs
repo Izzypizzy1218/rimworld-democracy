@@ -229,12 +229,6 @@ namespace DemocracyMod
         // ── 캐시 무효화 (관계, 특성 변경 시 외부에서 호출 가능) ──────────────
         public void InvalidateCache() => _cachedWeight = -1f;
 
-        // ── 세이브/로드 ───────────────────────────────────────────────────────
-        // 가중치는 런타임에 재계산되므로 저장 불필요
-        public override void PostExposeData()
-        {
-            base.PostExposeData();
-        }
     }
 
     // ── CompProperties 정의 (XML에서 참조) ───────────────────────────────────
