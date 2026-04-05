@@ -12,9 +12,9 @@
     <thingClass>DemocracyMod.Building_VoteTable</thingClass>
     <category>Building</category>
     <graphicData>
-      <texPath>Things/Building/Furniture/EndTable</texPath>
-      <graphicClass>Graphic_Multi</graphicClass>
-      <drawSize>(2,2)</drawSize>
+      <texPath>Things/Building/Misc/AnimalBed/AnimalSleepBox</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.5,1.5)</drawSize>
       <shaderType>Cutout</shaderType>
     </graphicData>
     <altitudeLayer>Building</altitudeLayer>
