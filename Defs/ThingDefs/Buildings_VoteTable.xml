@@ -36,7 +36,7 @@
     <!-- 스탯 -->
     <statBases>
       <MaxHitPoints>200</MaxHitPoints>
-      <WorkToBuild>3000</WorkToBuild>
+      <WorkToBuild>600</WorkToBuild>
       <Flammability>0.5</Flammability>
       <Beauty>6</Beauty>
     </statBases>
