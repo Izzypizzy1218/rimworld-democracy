@@ -12,7 +12,7 @@
     <thingClass>DemocracyMod.Building_VoteTable</thingClass>
     <category>Building</category>
     <graphicData>
-      <texPath>Things/Building/Furniture/TableShort</texPath>
+      <texPath>Things/Building/Furniture/EndTable</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
       <drawSize>(2,2)</drawSize>
       <shaderType>Cutout</shaderType>
