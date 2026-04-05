@@ -244,7 +244,12 @@ namespace DemocracyMod
             {
                 var mgr = VoteManager.GetFor(map);
                 if (mgr != null && mgr.HasActiveVote)
-                    return AlertReport.CulpritIs(mgr.activeVotes[0].voteTable);
+                {
+                    var tbl = mgr.activeVotes[0].voteTable;
+                    return tbl != null && !tbl.DestroyedOrNull()
+                        ? AlertReport.CulpritIs(tbl)
+                        : AlertReport.Active;
+                }
             }
             return AlertReport.Inactive;
         }
