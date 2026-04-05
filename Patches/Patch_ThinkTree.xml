@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  식민지원 씽크트리(ColonistLike)에 JobGiver_CastVote 노드를 주입합니다.
+
+  동작 원리:
+  - PatchOperationAdd로 최우선순위 위치(Prepend)에 JobGiver를 삽입합니다.
+  - VoteManager.StartVote()가 각 폰의 잡을 InterruptForced로 종료하면
+    씽크트리가 재평가되어 JobGiver_CastVote가 투표 잡을 생성합니다.
+  - 투표 중이 아닐 때는 TryGiveJob이 null을 반환해 성능 영향 없음.
+
+  주의: 1.6 Odyssey에서 ColonistLike 트리 구조가 변경된 경우
+        success="Always"이므로 패치 실패 시에도 모드가 로드됩니다.
+        그 경우 VoteManager가 직접 잡 인터럽트로 대처합니다.
+-->
+<Patch>
+
+  <!-- ColonistLike 씽크트리 루트에 투표 JobGiver 주입 -->
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThinkTreeDef[defName="ColonistLike"]/thinkRoot/subnodes</xpath>
+        <value>
+          <!-- 최우선 순위로 삽입: 투표 진행 중에는 다른 잡보다 우선 수행 -->
+          <li Class="DemocracyMod.JobGiver_CastVote" />
+        </value>
+        <order>Prepend</order>
+      </li>
+    </operations>
+  </Operation>
+
+</Patch>

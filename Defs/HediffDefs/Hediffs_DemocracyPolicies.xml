@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 비상 노동력: 이동/작업 속도 +30%, 2일 -->
+  <HediffDef>
+    <defName>DemMod_Hediff_RushWork</defName>
+    <label>emergency work order</label>
+    <description>Under a colony-mandated emergency labor order. Moving and working at an exhausting pace.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(1, 0.75, 0.2)</defaultLabelColor>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.3</MoveSpeed>
+          <WorkSpeedGlobal>0.3</WorkSpeedGlobal>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- 이달의 우수 정착민: 작업 속도 +10%, 7일 -->
+  <HediffDef>
+    <defName>DemMod_Hediff_TopSettler</defName>
+    <label>top settler of the month</label>
+    <description>Recognized by popular vote as this month's outstanding colonist. Working with extra motivation.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(1, 0.9, 0.1)</defaultLabelColor>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <statOffsets>
+          <WorkSpeedGlobal>0.1</WorkSpeedGlobal>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- 대청소의 날: 이동 속도 +15%, 1일 -->
+  <HediffDef>
+    <defName>DemMod_Hediff_CleaningDay</defName>
+    <label>cleaning day spirit</label>
+    <description>Everyone's pitching in for the big colony clean. Brisk and energized.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.5, 1, 0.5)</defaultLabelColor>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.15</MoveSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- 해진 옷 합법화: 거래 가격 -15%, 5일 -->
+  <HediffDef>
+    <defName>DemMod_Hediff_TaintedFashion</defName>
+    <label>wearing shabby clothes</label>
+    <description>The colony normalized wearing tainted or ragged clothes. Traders find this off-putting.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.5, 0.35, 0.2)</defaultLabelColor>
+    <isBad>true</isBad>
+    <stages>
+      <li>
+        <statOffsets>
+          <TradePriceImprovement>-0.15</TradePriceImprovement>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- 야식 권장: 작업 속도 -10% (낮 피로), 7일 -->
+  <HediffDef>
+    <defName>DemMod_Hediff_NightSnackTired</defName>
+    <label>daytime sluggishness</label>
+    <description>Staying up late for snacks has made working in the daytime harder than usual.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.5, 0.5, 0.7)</defaultLabelColor>
+    <isBad>true</isBad>
+    <stages>
+      <li>
+        <statOffsets>
+          <WorkSpeedGlobal>-0.1</WorkSpeedGlobal>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

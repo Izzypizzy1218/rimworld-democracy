@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  모든 인간형 폰(Human ThingDef)에 CompProperties_Voting을 주입합니다.
+  이로써 식민지원, 방문자, 죄수 등 모든 인간 폰이 투표 가중치 컴포넌트를 가집니다.
+
+  HarmonyPatches.Patch_Pawn_SpawnSetup 이 XML 패치의 안전망으로 동작합니다:
+  XML 주입이 실패하거나 다른 모드가 Human 정의를 대체해도
+  SpawnSetup 패치가 CompVoting을 동적으로 추가합니다.
+-->
+<Patch>
+
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Human"]/comps</xpath>
+        <value>
+          <li Class="DemocracyMod.CompProperties_Voting" />
+        </value>
+      </li>
+    </operations>
+  </Operation>
+
+</Patch>

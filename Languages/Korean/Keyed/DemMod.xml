@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- 투표 테이블 인스펙터 -->
+  <DemMod_InspectVoteActive>투표 진행 중: {0}</DemMod_InspectVoteActive>
+  <DemMod_InspectVoteProgress>투표 완료: {0}/{1}</DemMod_InspectVoteProgress>
+  <DemMod_InspectVoteScore>찬성: {0}명  반대: {1}명</DemMod_InspectVoteScore>
+  <DemMod_InspectIdle>대기 중 — 투표 가능 인원: {0}명</DemMod_InspectIdle>
+
+  <!-- Gizmo (하단 버튼) -->
+  <DemMod_StartVoteGizmo>투표 시작</DemMod_StartVoteGizmo>
+  <DemMod_StartVoteGizmoDesc>식민지원들에게 안건을 제안하는 투표를 시작합니다.</DemMod_StartVoteGizmoDesc>
+  <DemMod_ViewVoteGizmo>투표 현황</DemMod_ViewVoteGizmo>
+  <DemMod_ViewVoteGizmoDesc>진행 중인 투표 창을 엽니다.</DemMod_ViewVoteGizmoDesc>
+
+  <!-- 투표 시작 다이얼로그 -->
+  <DemMod_StartVoteTitle>안건 제안</DemMod_StartVoteTitle>
+  <DemMod_TopicType>안건 유형</DemMod_TopicType>
+  <DemMod_TopicLabel>안건 제목</DemMod_TopicLabel>
+  <DemMod_TopicDesc>설명</DemMod_TopicDesc>
+  <DemMod_ConfirmStartVote>투표 개시</DemMod_ConfirmStartVote>
+
+  <!-- 우클릭 메뉴 -->
+  <DemMod_ViewVote>진행 중인 투표 보기</DemMod_ViewVote>
+  <DemMod_StartGeneralVote>안건 제안...</DemMod_StartGeneralVote>
+  <DemMod_ProposeExecution>투표: {0} 처형</DemMod_ProposeExecution>
+  <DemMod_ProposeRelease>투표: {0} 석방</DemMod_ProposeRelease>
+  <DemMod_ProposeRecruitment>투표: {0} 영입</DemMod_ProposeRecruitment>
+
+  <!-- 안건 라벨/설명 -->
+  <DemMod_ExecuteLabel>{0} 처형</DemMod_ExecuteLabel>
+  <DemMod_ExecuteDesc>죄수 {0}을(를) 처형해야 합니까?</DemMod_ExecuteDesc>
+  <DemMod_ReleaseLabel>{0} 석방</DemMod_ReleaseLabel>
+  <DemMod_ReleaseDesc>죄수 {0}을(를) 풀어줘야 합니까?</DemMod_ReleaseDesc>
+  <DemMod_RecruitLabel>{0} 영입</DemMod_RecruitLabel>
+  <DemMod_RecruitDesc>{0}을(를) 식민지원으로 받아들여야 합니까?</DemMod_RecruitDesc>
+
+  <!-- 오류 메시지 -->
+  <DemMod_VoteAlreadyActive>이미 투표가 진행 중입니다.</DemMod_VoteAlreadyActive>
+  <DemMod_NotEnoughVoters>투표를 진행하려면 최소 {0}명이 필요합니다.</DemMod_NotEnoughVoters>
+
+  <!-- 시스템 메시지 -->
+  <DemMod_VoteStarted>투표가 소집됐습니다: "{0}"</DemMod_VoteStarted>
+  <DemMod_ResultPassed>가결</DemMod_ResultPassed>
+  <DemMod_ResultRejected>부결</DemMod_ResultRejected>
+  <DemMod_VoteResult>"{0}" — {1}  (찬성: {2}명, 반대: {3}명)</DemMod_VoteResult>
+  <DemMod_ExecutionCarriedOut>{0}이(가) 민주적 결의에 따라 처형되었습니다.</DemMod_ExecutionCarriedOut>
+  <DemMod_ExecutionNoExecutioner>{0} 처형이 가결되었으나, 처형을 집행할 식민지원이 없습니다.</DemMod_ExecutionNoExecutioner>
+  <DemMod_PrisonerReleased>{0}이(가) 민주적 결의에 따라 석방되었습니다.</DemMod_PrisonerReleased>
+  <DemMod_PrisonerRecruited>{0}이(가) 다수결로 식민지원이 되었습니다!</DemMod_PrisonerRecruited>
+  <DemMod_PolicyApplied>식민지 정책 "{0}"이(가) 채택되었습니다.</DemMod_PolicyApplied>
+
+  <!-- VoteWindow UI -->
+  <DemMod_TimeRemaining>남은 시간: {0}</DemMod_TimeRemaining>
+  <DemMod_TimeExpired>집계 중...</DemMod_TimeExpired>
+  <DemMod_For>찬성</DemMod_For>
+  <DemMod_Against>반대</DemMod_Against>
+  <DemMod_VoteFor>찬성</DemMod_VoteFor>
+  <DemMod_VoteAgainst>반대</DemMod_VoteAgainst>
+  <DemMod_VotePending>...</DemMod_VotePending>
+  <DemMod_Weight>가중치: {0}</DemMod_Weight>
+  <DemMod_ResultPassedBig>안건 가결</DemMod_ResultPassedBig>
+  <DemMod_ResultRejectedBig>안건 부결</DemMod_ResultRejectedBig>
+  <DemMod_FinalTally>최종 결과 — 찬성: {0}명, 반대: {1}명  ({2}/{3}명 투표)</DemMod_FinalTally>
+  <DemMod_Close>닫기</DemMod_Close>
+  <DemMod_MinimizeWindow>최소화</DemMod_MinimizeWindow>
+
+  <!-- CompVoting 인스펙터 -->
+  <DemMod_VoteWeight>투표 가중치: {0}</DemMod_VoteWeight>
+
+  <!-- 잡 설명 -->
+  <DemMod_JobReport_Voting>"{0}" 안건 투표 중</DemMod_JobReport_Voting>
+  <DemMod_JobReport_GoingToVote>투표하러 이동 중</DemMod_JobReport_GoingToVote>
+
+  <!-- 사전 정의 안건 -->
+  <DemMod_Prop_Holiday>공식 휴일 선포</DemMod_Prop_Holiday>
+  <DemMod_Prop_HolidayDesc>하루를 공식 휴일로 지정해 식민지원의 사기를 높입니다. [기분 +12, 1일]</DemMod_Prop_HolidayDesc>
+  <DemMod_Prop_Loan>미래 자원 담보 대출</DemMod_Prop_Loan>
+  <DemMod_Prop_LoanDesc>은 2,000개를 즉시 확보합니다. 15일 후 은 3,000개를 상환해야 하며, 못 하면 용병 습격이 옵니다.</DemMod_Prop_LoanDesc>
+  <DemMod_Prop_NutriPaste>영양 페이스트 합법화</DemMod_Prop_NutriPaste>
+  <DemMod_Prop_NutriPasteDesc>5일간 영양 페이스트 섭취 시 기분 페널티를 면제합니다.</DemMod_Prop_NutriPasteDesc>
+  <DemMod_Prop_EmergencyLabor>비상 노동력 착취</DemMod_Prop_EmergencyLabor>
+  <DemMod_Prop_EmergencyLaborDesc>2일간 이동/작업 속도 +30%. 종료 후 극심한 피로 [기분 -12, 2일].</DemMod_Prop_EmergencyLaborDesc>
+  <DemMod_Prop_CleaningDay>대청소의 날 선포</DemMod_Prop_CleaningDay>
+  <DemMod_Prop_CleaningDayDesc>1일간 청소 최우선 + 이동속도 +15%. 1일 후 작업 설정 복원.</DemMod_Prop_CleaningDayDesc>
+  <DemMod_Prop_TaintedClothes>해진 옷 착용 합법화</DemMod_Prop_TaintedClothes>
+  <DemMod_Prop_TaintedClothesDesc>5일간 오염/낡은 옷 기분 패널티 면제. 단 거래 가격 -15% 페널티.</DemMod_Prop_TaintedClothesDesc>
+  <DemMod_Prop_NightSnack>야식 권장 정책</DemMod_Prop_NightSnack>
+  <DemMod_Prop_NightSnackDesc>7일간 기분 +5. 단 낮에 작업속도 -10% 페널티.</DemMod_Prop_NightSnackDesc>
+  <DemMod_Prop_TopSettler>이달의 우수 정착민</DemMod_Prop_TopSettler>
+  <DemMod_Prop_TopSettlerDesc>랜덤 방식으로 1명을 선정해 7일간 작업속도 +10% + 기분 +10. 나머지는 질투 [기분 -3].</DemMod_Prop_TopSettlerDesc>
+  <DemMod_Prop_DrugParty>합법적 약물 파티</DemMod_Prop_DrugParty>
+  <DemMod_Prop_DrugPartyDesc>1일간 정신이상 발생 억제. 종료 후 전원 숙취 [기분 -8, 2일].</DemMod_Prop_DrugPartyDesc>
+  <DemMod_Prop_Scapegoat>희생양 추방</DemMod_Prop_Scapegoat>
+  <DemMod_Prop_ScapegoatDesc>사회관계 총합이 가장 낮은 식민지원 1명을 추방. 나머지 전원 기분 +5.</DemMod_Prop_ScapegoatDesc>
+  <DemMod_Prop_Gladiator>검투사 대회</DemMod_Prop_Gladiator>
+  <DemMod_Prop_GladiatorDesc>죄수 2명을 싸우게 합니다. 승자는 석방. 관람 식민지원 기분 +8. (죄수 2명 이상 필요)</DemMod_Prop_GladiatorDesc>
+  <DemMod_Prop_Execute>죄수 처형 결의</DemMod_Prop_Execute>
+  <DemMod_Prop_ExecuteDesc>선택한 죄수를 민주적 결의로 처형합니다.</DemMod_Prop_ExecuteDesc>
+  <DemMod_Prop_Release>죄수 석방 결의</DemMod_Prop_Release>
+  <DemMod_Prop_ReleaseDesc>선택한 죄수를 민주적 결의로 석방합니다.</DemMod_Prop_ReleaseDesc>
+  <DemMod_Prop_Recruit>죄수 영입 결의</DemMod_Prop_Recruit>
+  <DemMod_Prop_RecruitDesc>선택한 죄수를 다수결로 식민지원으로 받아들입니다.</DemMod_Prop_RecruitDesc>
+  <DemMod_SelectPrisoner>죄수 선택:</DemMod_SelectPrisoner>
+  <DemMod_NoPrisoner>죄수 없음</DemMod_NoPrisoner>
+  <DemMod_VoteDuration>투표 시간: {0}시간</DemMod_VoteDuration>
+
+  <!-- 결과 팝업 효과 설명 -->
+  <DemMod_ResultEffect_Rejected>안건이 부결되어 아무 효과도 적용되지 않습니다.</DemMod_ResultEffect_Rejected>
+  <DemMod_ResultEffect_Generic>결의안이 가결되어 효과가 적용됩니다.</DemMod_ResultEffect_Generic>
+  <DemMod_ResultEffect_Execute>{0}의 처형이 결정됐습니다. 근접 스킬이 가장 높은 식민지원이 집행합니다.</DemMod_ResultEffect_Execute>
+  <DemMod_ResultEffect_Release>{0}의 석방이 결정됐습니다. 진영 없이 풀려나 맵을 떠납니다.</DemMod_ResultEffect_Release>
+  <DemMod_ResultEffect_Recruit>{0}의 영입이 결정됐습니다. 식민지원으로 합류합니다.</DemMod_ResultEffect_Recruit>
+  <DemMod_Effect_Holiday>전 식민지원이 오늘 하루 Joy 일정으로 전환됩니다. 기분 +12가 부여되며, 내일 일정이 자동 복원됩니다.</DemMod_Effect_Holiday>
+  <DemMod_Effect_Loan>은 2,000개가 즉시 투하됩니다. 15일 후 은 3,000개를 상환하지 못하면 용병 습격이 발생합니다.</DemMod_Effect_Loan>
+  <DemMod_Effect_NutriPaste>5일간 영양 페이스트 섭취 시 발생하는 기분 페널티가 면제됩니다.</DemMod_Effect_NutriPaste>
+  <DemMod_Effect_EmergencyLabor>2일간 전원의 이동·작업 속도가 +30% 증가합니다. 종료 후 극심한 피로 [기분 -12, 2일]가 부여됩니다.</DemMod_Effect_EmergencyLabor>
+  <DemMod_Effect_CleaningDay>1일간 청소 작업 우선순위가 1로 설정되고 이동 속도가 +15% 증가합니다. 종료 후 작업 설정이 복원됩니다.</DemMod_Effect_CleaningDay>
+  <DemMod_Effect_TaintedClothes>5일간 오염·낡은 옷 착용 기분 패널티가 면제됩니다. 단 거래 가격이 -15% 하락합니다.</DemMod_Effect_TaintedClothes>
+  <DemMod_Effect_NightSnack>7일간 기분 +5가 유지됩니다. 낮 시간 작업 속도가 -10% 감소합니다.</DemMod_Effect_NightSnack>
+  <DemMod_Effect_TopSettler>랜덤 방식으로 우수 정착민 1명을 선정해 7일간 작업 속도 +10%·기분 +10을 부여합니다. 나머지는 질투심 [기분 -3]을 느낍니다.</DemMod_Effect_TopSettler>
+  <DemMod_Effect_DrugParty>1일간 정신이상 발생이 억제됩니다. 종료 후 전원에게 숙취 [기분 -8, 2일]가 부여됩니다.</DemMod_Effect_DrugParty>
+  <DemMod_Effect_Scapegoat>사회관계 총합이 가장 낮은 식민지원 1명이 추방됩니다. 남은 전원에게 안도감 [기분 +5]이 부여됩니다.</DemMod_Effect_Scapegoat>
+  <DemMod_Effect_Gladiator>죄수 2명이 검투사 대회에 투입됩니다. 승자는 자유를 얻고, 관람 식민지원들은 혈전 흥분 [기분 +8]을 느낍니다.</DemMod_Effect_Gladiator>
+
+  <!-- 정책 시스템 메시지 -->
+  <DemMod_LoanDropped>은 {0}개가 투하됐습니다. 15일 후 은 3,000개를 상환해야 합니다.</DemMod_LoanDropped>
+  <DemMod_LoanDue>대출 은 {0}개를 성공적으로 상환했습니다.</DemMod_LoanDue>
+  <DemMod_LoanDefault>은 {0}개가 부족합니다! 채권자들이 용병을 보냈습니다!</DemMod_LoanDefault>
+  <DemMod_NutriPasteActive>5일간 영양 페이스트 섭취 페널티가 면제됩니다.</DemMod_NutriPasteActive>
+  <DemMod_TaintedActive>5일간 오염된 옷 착용 페널티가 면제됩니다. 단 거래 가격이 하락합니다.</DemMod_TaintedActive>
+  <DemMod_DrugPartyActive>1일간 약물 파티가 허가됩니다. 내일 아침엔 대가를 치르게 됩니다...</DemMod_DrugPartyActive>
+  <DemMod_TopSettler_ByWealth>자산 최고 보유자</DemMod_TopSettler_ByWealth>
+  <DemMod_TopSettler_BySkill>스킬 총합 최고</DemMod_TopSettler_BySkill>
+  <DemMod_TopSettler_ByLuck>랜덤 행운</DemMod_TopSettler_ByLuck>
+  <DemMod_TopSettlerAwarded>{0}이(가) 이달의 우수 정착민으로 선정됐습니다! (선정 방식: {1})</DemMod_TopSettlerAwarded>
+  <DemMod_ScapegoatBanished>{0}이(가) 희생양으로 추방됐습니다.</DemMod_ScapegoatBanished>
+  <DemMod_GladiatorFightBegins>검투사 대회 시작: {0} vs {1}!</DemMod_GladiatorFightBegins>
+  <DemMod_GladiatorWinner>{0}이(가) 검투사 대회에서 승리해 자유를 얻었습니다!</DemMod_GladiatorWinner>
+
+  <!-- 히스토리 창 -->
+  <DemMod_HistoryGizmo>투표 기록</DemMod_HistoryGizmo>
+  <DemMod_HistoryGizmoDesc>완료된 투표 {0}건의 기록을 봅니다.</DemMod_HistoryGizmoDesc>
+  <DemMod_HistoryTitle>투표 기록</DemMod_HistoryTitle>
+  <DemMod_HistoryEmpty>아직 완료된 투표가 없습니다.</DemMod_HistoryEmpty>
+  <DemMod_HistoryTally>찬성: {0}  반대: {1}  ({2}/{3}명 투표)</DemMod_HistoryTally>
+
+  <!-- Alert -->
+  <DemMod_AlertVoteLabel>투표 진행 중</DemMod_AlertVoteLabel>
+  <DemMod_AlertVoteDesc>식민지 투표가 진행 중입니다: "{0}" — {1}/{2}명 투표 완료.</DemMod_AlertVoteDesc>
+
+</LanguageData>

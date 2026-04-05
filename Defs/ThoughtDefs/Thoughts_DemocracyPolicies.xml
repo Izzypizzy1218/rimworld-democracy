@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 공식 휴일: +12 기분, 1일 -->
+  <ThoughtDef>
+    <defName>DemMod_Policy_Holiday</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>1</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>colony holiday</label>
+        <description>The colony voted to take a day off. It felt good to rest and celebrate together.</description>
+        <baseMoodEffect>12</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 비상 노동력 종료 후 극심한 피로: -12 기분, 2일 -->
+  <ThoughtDef>
+    <defName>DemMod_Policy_Exhaustion</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>2</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>utterly exhausted</label>
+        <description>That emergency labor order pushed me way past my limits. I'm running on empty.</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 이달의 우수 정착민 - 수상자 기분: +10, 7일 -->
+  <ThoughtDef>
+    <defName>DemMod_Policy_TopSettlerMood</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>7</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>top settler of the month</label>
+        <description>The colony voted me as this month's outstanding member. I feel proud and motivated.</description>
+        <baseMoodEffect>10</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 이달의 우수 정착민 - 나머지 질투: -3, 7일 -->
+  <ThoughtDef>
+    <defName>DemMod_Policy_Jealousy</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>7</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>overlooked again</label>
+        <description>They voted for someone else as top settler. I suppose I'll have to try harder.</description>
+        <baseMoodEffect>-3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 희생양 추방 후 안도감: +5, 3일 -->
+  <ThoughtDef>
+    <defName>DemMod_Policy_Relief</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>3</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>good riddance</label>
+        <description>The colony voted to banish that troublemaker. Tensions feel a lot lighter now.</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 검투사 관람 흥분: +8, 1일 -->
+  <ThoughtDef>
+    <defName>DemMod_Policy_BloodSport</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>1</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>thrilling gladiator fight</label>
+        <description>Watched two fighters battle it out in a colony-sanctioned gladiator match. Got the blood pumping!</description>
+        <baseMoodEffect>8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 약물 파티 숙취: -8, 2일 -->
+  <ThoughtDef>
+    <defName>DemMod_Policy_DrugHangover</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>2</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>drug party hangover</label>
+        <description>The colony drug party was fun at the time, but my head is absolutely pounding now.</description>
+        <baseMoodEffect>-8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 야식 권장 - 즐거움: +5, 7일 -->
+  <ThoughtDef>
+    <defName>DemMod_Policy_NightSnack</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>7</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>enjoying late-night snacks</label>
+        <description>The colony officially encourages late-night eating. Nothing beats a midnight bite.</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

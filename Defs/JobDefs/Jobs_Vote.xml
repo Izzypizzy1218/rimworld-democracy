@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 투표 잡: 폰이 투표 테이블로 이동해 투표 행동을 수행합니다 -->
+  <JobDef>
+    <defName>DemMod_CastVote</defName>
+    <label>cast vote</label>
+    <driverClass>DemocracyMod.JobDriver_CastVote</driverClass>
+    <reportString>voting on PawnJobLabel.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+</Defs>

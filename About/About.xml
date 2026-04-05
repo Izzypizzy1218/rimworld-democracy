@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Democracy Mod — Colony Voting System</name>
+  <author>DemocracyMod</author>
+  <packageId>DemocracyMod.ColonyVoting</packageId>
+  <description>
+Adds a full democracy and voting system to RimWorld.
+
+Place a Voting Table and colonists will hold democratic votes on key decisions:
+- Prisoner execution, release, or recruitment
+- Colony policy proposals
+- Resource allocation
+
+Each colonist's vote is weighted by their Social skill, traits, mood, and relationships.
+Compatible with RimWorld 1.5 and 1.6 (Odyssey).
+  </description>
+  <supportedVersions>
+    <li>1.5</li>
+    <li>1.6</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+  </loadAfter>
+</ModMetaData>

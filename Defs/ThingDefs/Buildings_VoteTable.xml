@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       투표 테이블 — 회의 가구
+       림들이 이 가구 주변에 모여 민주적 투표를 진행합니다.
+  ═══════════════════════════════════════════════════════════════════════════ -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>DemMod_VoteTable</defName>
+    <label>voting table</label>
+    <description>A round table where colonists gather to cast votes on important colony decisions. Decisions made here carry the weight of democratic consensus.</description>
+    <thingClass>DemocracyMod.Building_VoteTable</thingClass>
+    <category>Building</category>
+    <graphicData>
+      <texPath>Things/Building/DemMod/VoteBox</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <shaderType>Cutout</shaderType>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.3</fillPercent>
+    <blockWind>false</blockWind>
+    <castEdgeShadows>false</castEdgeShadows>
+    <pathCost>14</pathCost>
+    <canOverlapZones>false</canOverlapZones>
+    <rotatable>false</rotatable>
+
+    <!-- 크기: 1×1 타일 -->
+    <size>(1,1)</size>
+
+    <!-- 인터랙션 셀: 테이블 앞쪽 -->
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,1)</interactionCellOffset>
+
+    <!-- 스탯 -->
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>3000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Beauty>6</Beauty>
+    </statBases>
+
+    <!-- 재료 비용 -->
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+
+    <!-- 건설 카테고리 -->
+    <designationCategory>Misc</designationCategory>
+    <uiOrder>2200</uiOrder>
+
+    <!-- 손상 테마 -->
+    <repairEffect>Repair</repairEffect>
+    <soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
+
+    <!-- 실내 전용 (선호) -->
+    <building>
+      <isNaturalRock>false</isNaturalRock>
+      <isEdifice>false</isEdifice>
+    </building>
+
+  </ThingDef>
+
+</Defs>

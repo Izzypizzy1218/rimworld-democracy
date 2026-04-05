@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- ── 투표 테이블 인스펙터 ──────────────────────────────────────────────── -->
+  <DemMod_InspectVoteActive>Vote in progress: {0}</DemMod_InspectVoteActive>
+  <DemMod_InspectVoteProgress>Votes cast: {0}/{1}</DemMod_InspectVoteProgress>
+  <DemMod_InspectVoteScore>For: {0}  Against: {1}</DemMod_InspectVoteScore>
+  <DemMod_InspectIdle>Idle — {0} eligible voters available</DemMod_InspectIdle>
+
+  <!-- ── Gizmo (하단 버튼) ──────────────────────────────────────────────────── -->
+  <DemMod_StartVoteGizmo>Start Vote</DemMod_StartVoteGizmo>
+  <DemMod_StartVoteGizmoDesc>Open the voting dialog to propose a motion to your colonists.</DemMod_StartVoteGizmoDesc>
+  <DemMod_ViewVoteGizmo>View Vote</DemMod_ViewVoteGizmo>
+  <DemMod_ViewVoteGizmoDesc>Open the ongoing vote window.</DemMod_ViewVoteGizmoDesc>
+
+  <!-- ── 투표 시작 다이얼로그 ──────────────────────────────────────────────── -->
+  <DemMod_StartVoteTitle>Propose a Vote</DemMod_StartVoteTitle>
+  <DemMod_TopicType>Topic type</DemMod_TopicType>
+  <DemMod_TopicLabel>Motion title</DemMod_TopicLabel>
+  <DemMod_TopicDesc>Description</DemMod_TopicDesc>
+  <DemMod_ConfirmStartVote>Call to Vote</DemMod_ConfirmStartVote>
+
+  <!-- ── 우클릭 메뉴 (죄수) ────────────────────────────────────────────────── -->
+  <DemMod_ViewVote>View ongoing vote</DemMod_ViewVote>
+  <DemMod_StartGeneralVote>Propose a vote...</DemMod_StartGeneralVote>
+  <DemMod_ProposeExecution>Vote: execute {0}</DemMod_ProposeExecution>
+  <DemMod_ProposeRelease>Vote: release {0}</DemMod_ProposeRelease>
+  <DemMod_ProposeRecruitment>Vote: recruit {0}</DemMod_ProposeRecruitment>
+
+  <!-- ── 투표 라벨/설명 (죄수 안건 자동 생성) ─────────────────────────────── -->
+  <DemMod_ExecuteLabel>Execute {0}</DemMod_ExecuteLabel>
+  <DemMod_ExecuteDesc>Should we execute the prisoner {0}?</DemMod_ExecuteDesc>
+  <DemMod_ReleaseLabel>Release {0}</DemMod_ReleaseLabel>
+  <DemMod_ReleaseDesc>Should we release the prisoner {0} back to the wild?</DemMod_ReleaseDesc>
+  <DemMod_RecruitLabel>Recruit {0}</DemMod_RecruitLabel>
+  <DemMod_RecruitDesc>Should we offer {0} a place in our colony?</DemMod_RecruitDesc>
+
+  <!-- ── 오류 메시지 ───────────────────────────────────────────────────────── -->
+  <DemMod_VoteAlreadyActive>A vote is already in progress.</DemMod_VoteAlreadyActive>
+  <DemMod_NotEnoughVoters>At least {0} colonists are required to hold a vote.</DemMod_NotEnoughVoters>
+
+  <!-- ── 시스템 메시지 ─────────────────────────────────────────────────────── -->
+  <DemMod_VoteStarted>A vote has been called: "{0}"</DemMod_VoteStarted>
+  <DemMod_ResultPassed>PASSED</DemMod_ResultPassed>
+  <DemMod_ResultRejected>REJECTED</DemMod_ResultRejected>
+  <DemMod_VoteResult>"{0}" — {1}  (For: {2}, Against: {3})</DemMod_VoteResult>
+  <DemMod_ExecutionCarriedOut>{0} has been executed by democratic decree.</DemMod_ExecutionCarriedOut>
+  <DemMod_ExecutionNoExecutioner>Vote to execute {0} passed, but no colonist could carry out the sentence.</DemMod_ExecutionNoExecutioner>
+  <DemMod_PrisonerReleased>{0} has been released by democratic decree.</DemMod_PrisonerReleased>
+  <DemMod_PrisonerRecruited>{0} has been welcomed into the colony by popular vote!</DemMod_PrisonerRecruited>
+  <DemMod_PolicyApplied>Colony policy "{0}" has been adopted.</DemMod_PolicyApplied>
+
+  <!-- ── VoteWindow UI ────────────────────────────────────────────────────── -->
+  <DemMod_TimeRemaining>Time remaining: {0}</DemMod_TimeRemaining>
+  <DemMod_TimeExpired>Counting votes...</DemMod_TimeExpired>
+  <DemMod_For>For</DemMod_For>
+  <DemMod_Against>Against</DemMod_Against>
+  <DemMod_VoteFor>FOR</DemMod_VoteFor>
+  <DemMod_VoteAgainst>AGAINST</DemMod_VoteAgainst>
+  <DemMod_VotePending>...</DemMod_VotePending>
+  <DemMod_Weight>weight: {0}</DemMod_Weight>
+  <DemMod_ResultPassedBig>MOTION PASSED</DemMod_ResultPassedBig>
+  <DemMod_ResultRejectedBig>MOTION REJECTED</DemMod_ResultRejectedBig>
+  <DemMod_FinalTally>Final tally — For: {0}, Against: {1}  ({2}/{3} colonists voted)</DemMod_FinalTally>
+  <DemMod_Close>Close</DemMod_Close>
+  <DemMod_MinimizeWindow>Minimize</DemMod_MinimizeWindow>
+
+  <!-- ── CompVoting 인스펙터 ───────────────────────────────────────────────── -->
+  <DemMod_VoteWeight>Vote weight: {0}</DemMod_VoteWeight>
+
+  <!-- ── 잡 설명 ───────────────────────────────────────────────────────────── -->
+  <DemMod_JobReport_Voting>voting on "{0}"</DemMod_JobReport_Voting>
+  <DemMod_JobReport_GoingToVote>going to vote</DemMod_JobReport_GoingToVote>
+
+  <!-- ── Alert ────────────────────────────────────────────────────────────── -->
+  <DemMod_AlertVoteLabel>Vote in progress</DemMod_AlertVoteLabel>
+  <DemMod_AlertVoteDesc>A colony vote is underway: "{0}" — {1}/{2} colonists have voted.</DemMod_AlertVoteDesc>
+
+  <!-- ── 사전 정의 안건 ──────────────────────────────────────────────────── -->
+  <DemMod_Prop_Holiday>Declare Colony Holiday</DemMod_Prop_Holiday>
+  <DemMod_Prop_HolidayDesc>Designate a rest day to boost colonist morale. [Mood +12, 1 day]</DemMod_Prop_HolidayDesc>
+  <DemMod_Prop_Loan>Future Resource Loan</DemMod_Prop_Loan>
+  <DemMod_Prop_LoanDesc>Receive 2,000 silver immediately. Repay 3,000 silver in 15 days or face a mercenary raid.</DemMod_Prop_LoanDesc>
+  <DemMod_Prop_NutriPaste>Legalize Nutrient Paste</DemMod_Prop_NutriPaste>
+  <DemMod_Prop_NutriPasteDesc>Waive the mood penalty for eating nutrient paste for 5 days.</DemMod_Prop_NutriPasteDesc>
+  <DemMod_Prop_EmergencyLabor>Emergency Labor Exploitation</DemMod_Prop_EmergencyLabor>
+  <DemMod_Prop_EmergencyLaborDesc>Move/work speed +30% for 2 days. Ends with extreme exhaustion [Mood -12, 2 days].</DemMod_Prop_EmergencyLaborDesc>
+  <DemMod_Prop_CleaningDay>Declare Cleaning Day</DemMod_Prop_CleaningDay>
+  <DemMod_Prop_CleaningDayDesc>Cleaning priority 1 + move speed +15% for 1 day. Work settings restored after.</DemMod_Prop_CleaningDayDesc>
+  <DemMod_Prop_TaintedClothes>Legalize Shabby Clothes</DemMod_Prop_TaintedClothes>
+  <DemMod_Prop_TaintedClothesDesc>Waive tainted/worn apparel mood penalties for 5 days. Trade price -15% penalty applies.</DemMod_Prop_TaintedClothesDesc>
+  <DemMod_Prop_NightSnack>Promote Night Snacking</DemMod_Prop_NightSnack>
+  <DemMod_Prop_NightSnackDesc>Mood +5 for 7 days. Work speed -10% penalty during the day.</DemMod_Prop_NightSnackDesc>
+  <DemMod_Prop_TopSettler>Settler of the Month</DemMod_Prop_TopSettler>
+  <DemMod_Prop_TopSettlerDesc>Randomly select 1 colonist for work speed +10% and mood +10 for 7 days. Others get jealousy [Mood -3].</DemMod_Prop_TopSettlerDesc>
+  <DemMod_Prop_DrugParty>Legal Drug Party</DemMod_Prop_DrugParty>
+  <DemMod_Prop_DrugPartyDesc>Suppress mental breaks for 1 day. Everyone gets a hangover after [Mood -8, 2 days].</DemMod_Prop_DrugPartyDesc>
+  <DemMod_Prop_Scapegoat>Banish the Scapegoat</DemMod_Prop_Scapegoat>
+  <DemMod_Prop_ScapegoatDesc>Banish the colonist with the lowest social standing. Everyone else gets relief [Mood +5].</DemMod_Prop_ScapegoatDesc>
+  <DemMod_Prop_Gladiator>Gladiator Tournament</DemMod_Prop_Gladiator>
+  <DemMod_Prop_GladiatorDesc>Two prisoners fight it out. Winner earns freedom. Spectators get mood +8. (Requires 2+ prisoners)</DemMod_Prop_GladiatorDesc>
+
+  <!-- ── 결과 팝업 효과 설명 ──────────────────────────────────────────────── -->
+  <DemMod_ResultEffect_Rejected>The motion was rejected. No effects will be applied.</DemMod_ResultEffect_Rejected>
+  <DemMod_ResultEffect_Generic>The motion passed and its effects are now in force.</DemMod_ResultEffect_Generic>
+  <DemMod_ResultEffect_Execute>The execution of {0} has been authorized. The colonist with the highest melee skill will carry out the sentence.</DemMod_ResultEffect_Execute>
+  <DemMod_ResultEffect_Release>{0} will be released. They will leave the colony as a free person with no faction.</DemMod_ResultEffect_Release>
+  <DemMod_ResultEffect_Recruit>{0} has been welcomed into the colony. They are now a colonist.</DemMod_ResultEffect_Recruit>
+  <DemMod_Effect_Holiday>All colonists switch to Joy schedules for today. Mood +12. Schedules restore automatically tomorrow.</DemMod_Effect_Holiday>
+  <DemMod_Effect_Loan>2,000 silver is air-dropped immediately. Repay 3,000 silver within 15 days or face a mercenary raid.</DemMod_Effect_Loan>
+  <DemMod_Effect_NutriPaste>Nutrient paste mood penalties are waived for 5 days.</DemMod_Effect_NutriPaste>
+  <DemMod_Effect_EmergencyLabor>All colonists gain +30% move and work speed for 2 days. Extreme exhaustion (Mood -12) follows when it ends.</DemMod_Effect_EmergencyLabor>
+  <DemMod_Effect_CleaningDay>Cleaning priority set to 1 and move speed +15% for 1 day. Work settings restore automatically after.</DemMod_Effect_CleaningDay>
+  <DemMod_Effect_TaintedClothes>Tainted and worn apparel mood penalties waived for 5 days. Trade prices drop by 15%.</DemMod_Effect_TaintedClothes>
+  <DemMod_Effect_NightSnack>Mood +5 for 7 days. Work speed -10% during the day as a side effect.</DemMod_Effect_NightSnack>
+  <DemMod_Effect_TopSettler>One colonist is randomly selected as Settler of the Month: work speed +10% and mood +10 for 7 days. Others get jealousy (Mood -3).</DemMod_Effect_TopSettler>
+  <DemMod_Effect_DrugParty>Mental breaks suppressed for 1 day. Everyone gets a hangover (Mood -8, 2 days) when it ends.</DemMod_Effect_DrugParty>
+  <DemMod_Effect_Scapegoat>The colonist with the lowest social standing is banished. Everyone remaining gets relief (Mood +5).</DemMod_Effect_Scapegoat>
+  <DemMod_Effect_Gladiator>Two prisoners enter the arena. The winner earns their freedom. Spectators get Blood Sport excitement (Mood +8).</DemMod_Effect_Gladiator>
+
+  <!-- ── 정책 시스템 메시지 ──────────────────────────────────────────────── -->
+  <DemMod_LoanDropped>{0} silver has been air-dropped. You have 15 days to repay 3,000 silver.</DemMod_LoanDropped>
+  <DemMod_LoanDue>Loan repaid successfully: {0} silver collected.</DemMod_LoanDue>
+  <DemMod_LoanDefault>Not enough silver — {0} short! The creditors have sent mercenaries!</DemMod_LoanDefault>
+  <DemMod_NutriPasteActive>Nutrient paste mood penalty waived for 5 days.</DemMod_NutriPasteActive>
+  <DemMod_TaintedActive>Tainted/worn apparel penalties waived for 5 days. Trade prices will suffer.</DemMod_TaintedActive>
+  <DemMod_DrugPartyActive>Drug party authorized for 1 day. Tomorrow morning's going to hurt...</DemMod_DrugPartyActive>
+  <DemMod_TopSettler_ByWealth>highest wealth</DemMod_TopSettler_ByWealth>
+  <DemMod_TopSettler_BySkill>highest skill total</DemMod_TopSettler_BySkill>
+  <DemMod_TopSettler_ByLuck>random luck</DemMod_TopSettler_ByLuck>
+  <DemMod_TopSettlerAwarded>{0} has been voted Settler of the Month! (Selected by: {1})</DemMod_TopSettlerAwarded>
+  <DemMod_ScapegoatBanished>{0} has been banished as the colony scapegoat.</DemMod_ScapegoatBanished>
+  <DemMod_GladiatorFightBegins>Gladiator tournament begins: {0} vs {1}!</DemMod_GladiatorFightBegins>
+  <DemMod_GladiatorWinner>{0} won the gladiator tournament and earned their freedom!</DemMod_GladiatorWinner>
+  <DemMod_Prop_Execute>Execute Prisoner</DemMod_Prop_Execute>
+  <DemMod_Prop_ExecuteDesc>Execute the selected prisoner by democratic resolution.</DemMod_Prop_ExecuteDesc>
+  <DemMod_Prop_Release>Release Prisoner</DemMod_Prop_Release>
+  <DemMod_Prop_ReleaseDesc>Release the selected prisoner by democratic resolution.</DemMod_Prop_ReleaseDesc>
+  <DemMod_Prop_Recruit>Recruit Prisoner</DemMod_Prop_Recruit>
+  <DemMod_Prop_RecruitDesc>Accept the selected prisoner as a colonist by popular vote.</DemMod_Prop_RecruitDesc>
+  <DemMod_SelectPrisoner>Select prisoner:</DemMod_SelectPrisoner>
+  <DemMod_NoPrisoner>No prisoners</DemMod_NoPrisoner>
+  <DemMod_VoteDuration>Vote duration: {0} hour(s)</DemMod_VoteDuration>
+
+  <!-- ── 히스토리 창 ────────────────────────────────────────────────────── -->
+  <DemMod_HistoryGizmo>Vote History</DemMod_HistoryGizmo>
+  <DemMod_HistoryGizmoDesc>View the record of {0} completed vote(s).</DemMod_HistoryGizmoDesc>
+  <DemMod_HistoryTitle>Vote History</DemMod_HistoryTitle>
+  <DemMod_HistoryEmpty>No votes have been completed yet.</DemMod_HistoryEmpty>
+  <DemMod_HistoryTally>For: {0}  Against: {1}  ({2}/{3} voted)</DemMod_HistoryTally>
+
+  <!-- ── Thought ───────────────────────────────────────────────────────────── -->
+  <!-- (label/description defined in ThoughtDef XML) -->
+
+</LanguageData>
