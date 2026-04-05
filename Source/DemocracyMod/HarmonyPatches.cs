@@ -158,26 +158,21 @@ namespace DemocracyMod
     [HarmonyPatch]
     public static class Patch_TryGainMemory_Suppress
     {
-        // 런타임에 올바른 오버로드를 탐색
-        static System.Reflection.MethodBase TargetMethod()
+        // TargetMethods: GetDeclaredMethods로 ambiguity 없이 ThoughtDef 첫 인자 오버로드만 수집
+        static IEnumerable<System.Reflection.MethodBase> TargetMethods()
         {
-            // ThoughtDef + Pawn 오버로드 시도
-            var m = AccessTools.Method(typeof(MemoryThoughtHandler), "TryGainMemory",
-                new Type[] { typeof(ThoughtDef), typeof(Pawn) });
-            if (m != null) return m;
-            // ThoughtDef 단독 오버로드 시도
-            m = AccessTools.Method(typeof(MemoryThoughtHandler), "TryGainMemory",
-                new Type[] { typeof(ThoughtDef) });
-            if (m != null) return m;
-            // 첫 번째 오버로드 반환
-            return AccessTools.Method(typeof(MemoryThoughtHandler), "TryGainMemory");
+            foreach (var m in AccessTools.GetDeclaredMethods(typeof(MemoryThoughtHandler)))
+            {
+                if (m.Name != "TryGainMemory") continue;
+                var parms = m.GetParameters();
+                if (parms.Length > 0 && parms[0].ParameterType == typeof(ThoughtDef))
+                    yield return m;
+            }
         }
 
         [HarmonyPrefix]
-        public static bool Prefix(MemoryThoughtHandler __instance, object[] __args)
+        public static bool Prefix(MemoryThoughtHandler __instance, ThoughtDef def)
         {
-            // 첫 번째 인자가 ThoughtDef
-            var def = __args.Length > 0 ? __args[0] as ThoughtDef : null;
             if (def == null) return true;
 
             var pawn = __instance.pawn;
