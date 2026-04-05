@@ -109,7 +109,7 @@ namespace DemocracyMod
             GUI.color   = Color.gray;
             string dateStr = GenDate.DateFullStringAt(
                 vote.startTick + vote.durationTicks,
-                Find.WorldGrid.LongLatOf(Find.CurrentMap.Tile));
+                Find.WorldGrid.LongLatOf(_mgr.map?.Tile ?? 0));
             Widgets.Label(new Rect(rect.x, rect.y + 6f, rect.width - 4f, 18f), dateStr);
 
             // ── 투표 수 ──────────────────────────────────────────────────────

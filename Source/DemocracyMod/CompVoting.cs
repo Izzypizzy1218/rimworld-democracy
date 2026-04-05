@@ -223,6 +223,7 @@ namespace DemocracyMod
         // ── 인스펙터 표시 ─────────────────────────────────────────────────────
         public override string CompInspectStringExtra()
         {
+            if (Pawn?.Faction != Faction.OfPlayer) return null;
             return "DemMod_VoteWeight".Translate(GetVoteWeight().ToString("F2"));
         }
 

@@ -16,19 +16,5 @@
     </stages>
   </ThoughtDef>
 
-  <!-- 투표 결과가 자신의 의사와 달랐을 때 부정적 기억 (선택적 확장용) -->
-  <ThoughtDef>
-    <defName>DemMod_VoteOverruledThought</defName>
-    <thoughtClass>Thought_Memory</thoughtClass>
-    <durationDays>2</durationDays>
-    <stackLimit>1</stackLimit>
-    <stages>
-      <li>
-        <label>vote was overruled</label>
-        <description>The colony voted differently than I did. I respect the outcome, but I'm not happy about it.</description>
-        <baseMoodEffect>-3</baseMoodEffect>
-      </li>
-    </stages>
-  </ThoughtDef>
 
 </Defs>

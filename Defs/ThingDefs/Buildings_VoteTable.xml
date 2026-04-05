@@ -52,7 +52,7 @@
 
     <!-- 손상 테마 -->
     <repairEffect>Repair</repairEffect>
-    <soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
+    <soundImpactDefault>BulletImpact_Wood</soundImpactDefault>
 
     <!-- 실내 전용 (선호) -->
     <building>
